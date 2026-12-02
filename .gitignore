@@ -1,0 +1,12 @@
+.env
+.env.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+backend/data/
+logs/
+frontend/node_modules/
+frontend/dist/
+SUBMISSION_GUIDE_CN.md
+.DS_Store
