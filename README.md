@@ -1,7 +1,8 @@
 # TailGuard Quant — Solana Long-Tail Liquidity Risk, Slippage-Aware Backtester & LP Planner
 
 > Built from scratch for the **CoinGecko × Superteam "Long Tail" Hackathon** (**Track: Trading & Financial Markets**).  
-> Market, pool reserve, and historical OHLCV candlestick data powered by **[CoinGecko API](https://www.coingecko.com/en/api)**.
+> 🎥 **2-Minute Walkthrough Video**: **[https://youtu.be/fKbT5V7WxhA](https://youtu.be/fKbT5V7WxhA)**  
+> 📊 Market, pool reserve, and historical OHLCV candlestick data powered by **[CoinGecko API](https://www.coingecko.com/en/api)**.
 
 ---
 
